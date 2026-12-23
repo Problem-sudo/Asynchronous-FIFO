@@ -47,6 +47,11 @@ The supplied testbench uses `DSIZE=8`, `ASIZE=3` (depth = 8), a 10 ns write-cloc
 - `wrst_n` resets write-side control logic; `rrst_n` resets read-side control logic. In normal use, reset both sides consistently before starting transfers.
 - The full-detection slice `wq2_rptr[ADDR_SIZE-2:0]` requires `ASIZE >= 2`.
 - RTL simulation cannot demonstrate real hardware metastability behavior. FPGA implementation also requires appropriate CDC and timing review.
+  ## Simulation Results
+
+The following waveform demonstrates the asynchronous FIFO read/write operations and full/empty flag behavior.
+
+![Asynchronous FIFO Simulation Waveform](Assets/Waveform.png)
 
 ## References
 
