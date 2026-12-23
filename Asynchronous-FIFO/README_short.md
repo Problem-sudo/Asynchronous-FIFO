@@ -50,5 +50,5 @@ The supplied testbench uses `DSIZE=8`, `ASIZE=3` (depth = 8), a 10 ns write-cloc
 
 ## References
 
-- [Clifford E. Cummings, Simulation and Synthesis Techniques for Asynchronous FIFO Design](http://www.sunburst-design.com/papers/CummingsSNUG2002SJ_FIFO1.pdf)
+
 - [VLSI Verify – Asynchronous FIFO](https://vlsiverify.com/verilog/verilog-codes/asynchronous-fifo/)
